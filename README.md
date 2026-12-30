@@ -1,7 +1,7 @@
 <!-- Typing Header -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2500&pause=800&color=F78FB3&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+linkoro57;C%2B%2B+%26+Rust+Developer;Clean+Code;Optimized+Systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2500&pause=800&color=F78FB3&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+linkoro57;Rust+Developer;Clean+Code;Optimized+Systems" />
 </p>
 
 ---
